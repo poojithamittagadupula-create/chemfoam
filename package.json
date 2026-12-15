@@ -1,0 +1,17 @@
+{
+  "name": "chemfoam",
+  "version": "1.2.0",
+  "description": "ChemFoam — 1-Click Background Screen Share and Remote Control Daemon",
+  "scripts": {
+    "start": "./start.sh",
+    "stop": "./stop.sh",
+    "status": "./status.sh",
+    "build:host": "cd macos-host && swift build"
+  },
+  "keywords": [
+    "remote-desktop",
+    "screencapturekit",
+    "daemon"
+  ],
+  "license": "MIT"
+}
